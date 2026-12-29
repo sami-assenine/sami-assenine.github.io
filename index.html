@@ -1,0 +1,1543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Primary meta -->
+  <title>Sami Assenine — AI/ML Engineer &amp; PhD</title>
+  <meta name="description"
+    content="Sami Assenine is an AI/ML engineer and PhD in computer science with 5+ years of experience in deep reinforcement learning, multi-agent systems, LLMs, and AI security &amp; privacy.">
+  <meta name="author" content="Sami Assenine">
+  <meta name="theme-color" content="#0a0f1a">
+
+  <!-- Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sami Assenine — AI/ML Engineer &amp; PhD">
+  <meta property="og:description"
+    content="AI/ML engineer and PhD with 5+ years of experience turning learning algorithms into dependable systems — from reinforcement learning for drone fleets to AI privacy engineering.">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Sami Assenine — AI/ML Engineer &amp; PhD">
+  <meta name="twitter:description"
+    content="AI/ML engineer and PhD — deep reinforcement learning, multi-agent systems, LLMs, and AI security &amp; privacy.">
+
+  <!-- Favicons (existing personal "sami" signature mark) -->
+  <link href="assets/img/favicon.png" rel="icon" type="image/png">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Typography: Instrument Sans (UI), Instrument Serif (editorial accents), JetBrains Mono (labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap"
+    rel="stylesheet">
+
+  <!-- Design system -->
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <!-- Flag JS availability early so progressive enhancements can be styled safely -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+  <!-- Keyboard users: jump straight to the content -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- =========================================================
+       SITE HEADER — sticky glass navigation
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Sami Assenine — back to top">
+        <span class="brand-mark" aria-hidden="true">SA</span>
+        <span class="brand-name">Sami Assenine</span>
+      </a>
+
+      <!-- Desktop navigation -->
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#teaching">Teaching</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- English short CV lives at the project root -->
+        <a class="btn btn-accent btn-sm nav-cv" href="Sami_Assenine_Futurum_Vitae_short_2027_en.pdf" download
+          type="application/pdf">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 4v11m0 0 4.2-4.2M12 15l-4.2-4.2M5 20h14" />
+          </svg>
+          <span>Download CV</span>
+        </a>
+
+        <!-- Mobile / tablet menu toggle -->
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu"
+          aria-label="Open menu">
+          <span class="nav-toggle-box" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       MOBILE / TABLET MENU — full-screen overlay
+       ========================================================= -->
+  <div class="mobile-menu" id="mobile-menu">
+    <nav aria-label="Mobile primary">
+      <ul class="mobile-nav-list">
+        <li><a href="#about"><span class="mobile-num">01</span>About</a></li>
+        <li><a href="#experience"><span class="mobile-num">02</span>Experience</a></li>
+        <li><a href="#research"><span class="mobile-num">03</span>Research</a></li>
+        <li><a href="#projects"><span class="mobile-num">04</span>Projects</a></li>
+        <li><a href="#skills"><span class="mobile-num">05</span>Skills</a></li>
+        <li><a href="#education"><span class="mobile-num">06</span>Education</a></li>
+        <li><a href="#teaching"><span class="mobile-num">07</span>Teaching</a></li>
+        <li><a href="#contact"><span class="mobile-num">08</span>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a class="btn btn-accent" href="Sami_Assenine_Futurum_Vitae_short_2027_en.pdf" download type="application/pdf">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 4v11m0 0 4.2-4.2M12 15l-4.2-4.2M5 20h14" />
+        </svg>
+        <span>Download CV — English PDF</span>
+      </a>
+      <ul class="social-row">
+        <li>
+          <a class="social-link" href="https://www.linkedin.com/in/sami-assenine/" target="_blank"
+            rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-fill">
+              <path
+                d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.86-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13Zm1.78 13.02H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" />
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a class="social-link" href="https://scholar.google.fr/citations?user=jdRO0dcAAAAJ" target="_blank"
+            rel="noopener noreferrer" aria-label="Google Scholar (opens in a new tab)">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-fill">
+              <path
+                d="M5.24 13.77 0 9.5 12 0l12 9.5-5.24 4.27A7.22 7.22 0 0 0 12 9.5a7.22 7.22 0 0 0-6.76 4.27ZM12 10.8a7.2 7.2 0 0 0-7.2 7.2h14.4a7.2 7.2 0 0 0-7.2-7.2Z" />
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a class="social-link" href="https://github.com/sami15as42" target="_blank" rel="noopener noreferrer"
+            aria-label="GitHub (opens in a new tab)">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-fill">
+              <path
+                d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.82-.26.82-.58l-.01-2.04c-3.34.73-4.04-1.6-4.04-1.6-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22l-.01 3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3Z" />
+            </svg>
+          </a>
+        </li>
+      </ul>
+      <p class="mobile-menu-meta">Lyon, France · sami14as@gmail.com</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- =========================================================
+         HERO — name, positioning, portrait, current role
+         ========================================================= -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <!-- Decorative background: plume contours + soft glows -->
+      <div class="hero-bg" aria-hidden="true">
+        <span class="glow glow-lime"></span>
+        <span class="glow glow-ember"></span>
+        <img class="hero-contours" src="assets/img/plume-contours.svg" alt="" width="1000" height="900">
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">AI/ML Engineer · Data Scientist · R&amp;D Expert · PhD</p>
+
+          <h1 class="hero-title" id="hero-title">Sami <em>Assenine</em></h1>
+
+          <p class="hero-lead">
+            AI/ML engineer and PhD with <strong>5+ years of experience</strong> turning learning algorithms into
+            dependable systems — from deep reinforcement learning for drone fleets to privacy audits of modern AI
+            models.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-accent" href="#experience">
+              <span>Explore my work</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14m0 0-6-6m6 6-6 6" />
+              </svg>
+            </a>
+            <a class="btn btn-ghost" href="#contact">
+              <span>Get in touch</span>
+            </a>
+          </div>
+
+          <ul class="social-row">
+            <li>
+              <a class="social-link" href="https://www.linkedin.com/in/sami-assenine/" target="_blank"
+                rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-fill">
+                  <path
+                    d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.86-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13Zm1.78 13.02H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-link" href="https://scholar.google.fr/citations?user=jdRO0dcAAAAJ" target="_blank"
+                rel="noopener noreferrer" aria-label="Google Scholar (opens in a new tab)">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-fill">
+                  <path
+                    d="M5.24 13.77 0 9.5 12 0l12 9.5-5.24 4.27A7.22 7.22 0 0 0 12 9.5a7.22 7.22 0 0 0-6.76 4.27ZM12 10.8a7.2 7.2 0 0 0-7.2 7.2h14.4a7.2 7.2 0 0 0-7.2-7.2Z" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a class="social-link" href="https://github.com/sami15as42" target="_blank" rel="noopener noreferrer"
+                aria-label="GitHub (opens in a new tab)">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-fill">
+                  <path
+                    d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.82-.26.82-.58l-.01-2.04c-3.34.73-4.04-1.6-4.04-1.6-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.11-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.43.37.81 1.1.81 2.22l-.01 3.29c0 .32.21.7.82.58A12 12 0 0 0 12 .3Z" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="portrait">
+            <picture>
+              <source type="image/webp"
+                srcset="assets/img/me-bg-900.webp 900w, assets/img/me-bg-1600.webp 1600w"
+                sizes="(max-width: 960px) 92vw, 460px">
+              <img src="assets/img/me-bg-900.jpg" srcset="assets/img/me-bg-900.jpg 900w, assets/img/me-bg-1600.jpg 1600w"
+                sizes="(max-width: 960px) 92vw, 460px" width="900" height="598" fetchpriority="high"
+                alt="Sami Assenine working on a laptop in front of a whiteboard covered in equations.">
+            </picture>
+            <figcaption class="visually-hidden">Sami Assenine at work on AI research.</figcaption>
+          </figure>
+
+          <div class="hero-now">
+            <p class="mono-label"><span class="status-dot" aria-hidden="true"></span> Currently</p>
+            <p class="hero-now-role">R&amp;D Engineer — AI Security &amp; Privacy</p>
+            <p class="hero-now-org">Inria Grenoble · Since Dec 2026</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-foot">
+        <span class="mono-meta">Based in Lyon, France</span>
+        <a class="scroll-cue" href="#impact">
+          <span class="mono-meta">Scroll to explore</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 5v14m0 0 6-6m-6 6-6-6" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         IMPACT — quantified results from the CV (animated counters)
+         ========================================================= -->
+    <section class="impact" id="impact" aria-label="Key figures">
+      <div class="container">
+        <div class="impact-grid reveal">
+          <div class="impact-item">
+            <p class="impact-num"><span class="impact-val" data-count="5">5</span><span class="impact-suffix">+</span>
+            </p>
+            <p class="impact-label">Years building AI/ML solutions</p>
+          </div>
+          <div class="impact-item">
+            <p class="impact-num"><span class="impact-val" data-count="4">4</span></p>
+            <p class="impact-label">Modular R&amp;D frameworks</p>
+          </div>
+          <div class="impact-item">
+            <p class="impact-num"><span class="impact-val" data-count="6">6</span><span class="impact-suffix">+</span>
+            </p>
+            <p class="impact-label">Research fields</p>
+            <p class="impact-fields">AI · Optimization · Security · Network · Multi-agent systems · Mapping</p>
+          </div>
+          <div class="impact-item">
+            <p class="impact-num"><span class="impact-val" data-count="150">150</span><span
+                class="impact-suffix">+</span></p>
+            <p class="impact-label">Hours of teaching, mentoring &amp; training</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT — professional profile, quick facts, research interests
+         ========================================================= -->
+    <section class="section section--paper" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">01</span> About</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="about-title">Rigorous research, <em>practical</em> AI.</h2>
+            <p class="section-lede">Five years of designing, building, and validating AI systems — from algorithms on
+              paper to frameworks that run.</p>
+          </div>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p class="about-lead">I am a PhD in computer science and an R&amp;D engineer in AI, with more than five years
+              of experience designing and developing AI/ML solutions.</p>
+            <p>My expertise spans deep reinforcement learning, multi-agent and networked systems, combinatorial
+              optimization, LLMs, agentic AI, and the security and privacy of AI models. I enjoy owning the whole
+              development cycle — algorithmic design, data analysis, prototyping, and experimental validation — with a
+              constant focus on performance, robustness, documentation, and continuous improvement.</p>
+            <p>Today, I work on AI security and privacy at Inria Grenoble: assessing privacy risks in AI models,
+              experimenting with privacy-preserving techniques, and turning research into interactive learning tools.</p>
+
+            <div class="interests">
+              <h3 class="mini-title">Research interests</h3>
+              <ul class="tag-list">
+                <li class="tag">Machine &amp; Deep Learning</li>
+                <li class="tag">Reinforcement Learning</li>
+                <li class="tag">LLMs &amp; Agentic AI</li>
+                <li class="tag">AI Security &amp; Privacy</li>
+                <li class="tag">Multi-Agent Path Planning</li>
+                <li class="tag">Combinatorial Optimization</li>
+                <li class="tag">Gaussian Processes</li>
+                <li class="tag">Data Assimilation</li>
+                <li class="tag">Spatio-Temporal Mapping</li>
+                <li class="tag">Robot-Based Monitoring</li>
+                <li class="tag">Wireless Sensor Networks</li>
+              </ul>
+            </div>
+          </div>
+
+          <aside class="about-card reveal" aria-label="At a glance">
+            <div class="about-card-head">
+              <picture>
+                <source type="image/webp" srcset="assets/img/me-avatar-320.webp">
+                <img class="about-avatar" src="assets/img/me-avatar-320.jpg" width="320" height="320" loading="lazy"
+                  alt="Portrait of Sami Assenine">
+              </picture>
+              <div>
+                <p class="about-card-name">Sami Assenine</p>
+                <p class="about-card-role">AI/ML Engineer &amp; PhD</p>
+              </div>
+            </div>
+
+            <dl class="facts">
+              <div class="fact">
+                <dt>Current role</dt>
+                <dd>R&amp;D Engineer, AI Security &amp; Privacy<span>Inria Grenoble · since Dec 2026</span></dd>
+              </div>
+              <div class="fact">
+                <dt>PhD</dt>
+                <dd>Computer Science &amp; AI<span>INSA Lyon · Inria · CITI Lab, 2022–2026</span></dd>
+              </div>
+              <div class="fact">
+                <dt>Also graduated</dt>
+                <dd>Engineer's Degree in Computer Science <span lang="fr">(Ingénieur d'État en Informatique)</span><span>Master
+                    2 in Academic Research · 2022</span></dd>
+              </div>
+              <div class="fact">
+                <dt>Based in</dt>
+                <dd>Lyon, France</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EXPERIENCE — five roles from the CV, most recent first
+         ========================================================= -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">02</span> Experience</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="experience-title">From doctoral research to <em>R&amp;D engineering</em>.</h2>
+            <p class="section-lede">A track record of owning AI projects end to end — framing the problem, designing the
+              method, shipping the code, and proving the results.</p>
+          </div>
+        </header>
+
+        <ol class="xp-list">
+          <!-- Inria Grenoble — current role -->
+          <li class="xp-item reveal">
+            <div class="xp-meta">
+              <p class="xp-period">Dec 2026 — Present</p>
+              <p class="xp-place">Lyon, France</p>
+              <span class="badge-now"><span class="status-dot" aria-hidden="true"></span>Current role</span>
+            </div>
+            <div class="xp-body">
+              <h3 class="xp-role">R&amp;D Engineer — AI Security &amp; Privacy</h3>
+              <p class="xp-org">Inria Grenoble</p>
+              <p class="xp-summary">Designing and developing a mobile micro-learning module (ePoc) dedicated to auditing
+                the privacy and security of AI models.</p>
+              <ul class="xp-points">
+                <li>Assess privacy risks and quantify information leakage in AI models with open-source tools, notably
+                  the <strong>PANAME</strong> library.</li>
+                <li>Study, experiment with, and implement privacy-preserving techniques.</li>
+                <li>Analyze regulatory requirements for data protection and AI — <strong>GDPR</strong> and the
+                  <strong>EU AI Act</strong>.</li>
+                <li>Design and build experimental demonstrators illustrating privacy attacks on AI models and the
+                  effectiveness of protection mechanisms.</li>
+                <li>Integrate demonstrators and interactive educational content into a mobile learning app to raise
+                  awareness of AI privacy and security.</li>
+              </ul>
+              <ul class="tag-list tag-list--sm">
+                <li class="tag">AI Security &amp; Privacy</li>
+                <li class="tag">Privacy-Preserving ML</li>
+                <li class="tag">PANAME</li>
+                <li class="tag">GDPR / EU AI Act</li>
+                <li class="tag">ePoc</li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- PhD / R&D engineer -->
+          <li class="xp-item reveal">
+            <div class="xp-meta">
+              <p class="xp-period">2022 — 2026</p>
+              <p class="xp-place">Lyon, France</p>
+              <span class="badge-soft">PhD research</span>
+            </div>
+            <div class="xp-body">
+              <h3 class="xp-role">AI/ML R&amp;D Engineer — DRL &amp; Multi-Agent Optimization (PhD)</h3>
+              <p class="xp-org">INSA Lyon · Inria · CITI Lab</p>
+              <p class="xp-summary">Led a doctoral R&amp;D project end to end — needs analysis, methodology, algorithm
+                design, development, experimentation, validation, and scientific dissemination.</p>
+              <ul class="xp-points">
+                <li>Built expertise in deep reinforcement learning, mobility optimization, simulation, multi-agent
+                  systems, wireless sensor networks, drones, and spatio-temporal mapping.</li>
+                <li>Designed and developed <strong>4 modular R&amp;D frameworks</strong> (PyTorch, TensorFlow, TF-Agents,
+                  Ray RLlib, GPy, Adao, Gymnasium) integrating AI models, simulators, domain modules, and evaluation
+                  pipelines for informative path planning of mobile sensor fleets monitoring dynamic phenomena — under
+                  energy and communication-reliability constraints.</li>
+                <li>Developed and ran numerical simulations to evaluate AI performance on spatio-temporal and
+                  connectivity data.</li>
+                <li>Achieved up to <strong>93% reduction in information uncertainty</strong>, <strong>85% fewer mapping
+                    estimation errors</strong>, and a <strong>&gt;80% data transmission success rate</strong>.</li>
+                <li>Produced <strong>5 scientific and technical deliverables</strong> — including publications in the
+                  <em>IEEE Internet of Things Journal</em> and <em>IEEE WoWMoM</em> — and presented work to hundreds of
+                  international experts at <strong>7 meetings</strong>.</li>
+                <li>Contributed <strong>150+ hours</strong> of teaching, mentoring, and training, and collaborated in
+                  multidisciplinary teams across all project phases.</li>
+              </ul>
+              <ul class="tag-list tag-list--sm">
+                <li class="tag">Gaussian Process</li>
+                <li class="tag">Data Assimilation</li>
+                <li class="tag">Spatio-Temporal Mapping</li>
+                <li class="tag">Deep Reinforcement Learning</li>
+                <li class="tag">UAV-Based Monitoring</li>
+                <li class="tag">Multi-Agent Path Planning</li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- Final-year internship -->
+          <li class="xp-item reveal">
+            <div class="xp-meta">
+              <p class="xp-period">Oct 2021 — Jun 2022</p>
+              <p class="xp-place">Lyon, France</p>
+              <span class="badge-soft">Final-Year Internship</span>
+            </div>
+            <div class="xp-body">
+              <h3 class="xp-role">AI/ML Engineer</h3>
+              <p class="xp-org">INSA Lyon · Inria · CITI Lab</p>
+              <p class="xp-summary">Designed, developed, and deployed a deep reinforcement learning approach to jointly
+                optimize cooperative drone trajectories and the spatio-temporal mapping of pollution plumes under
+                energy constraints.</p>
+              <p class="xp-note">Research published in the <em>IEEE Internet of Things Journal</em>.</p>
+              <ul class="tag-list tag-list--sm">
+                <li class="tag">Path Planning</li>
+                <li class="tag">Optimization</li>
+                <li class="tag">Reinforcement Learning</li>
+                <li class="tag">Multi-Agent Cooperation</li>
+                <li class="tag">Pollution Mapping</li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- School of AI -->
+          <li class="xp-item reveal">
+            <div class="xp-meta">
+              <p class="xp-period">Sep 2019 — Jun 2021</p>
+              <p class="xp-place">Algiers, Algeria</p>
+            </div>
+            <div class="xp-body">
+              <h3 class="xp-role">R&amp;D Department Member</h3>
+              <p class="xp-org">School of AI — ESI Algiers</p>
+              <p class="xp-summary">Built machine learning and NLP models for hackathons and collaborative projects.
+                Led introductory AI training sessions and mentored other members in delivering their own projects.</p>
+              <ul class="tag-list tag-list--sm">
+                <li class="tag">Machine Learning</li>
+                <li class="tag">NLP</li>
+                <li class="tag">Mentoring</li>
+                <li class="tag">Hackathons</li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- BIOPURE internship -->
+          <li class="xp-item reveal">
+            <div class="xp-meta">
+              <p class="xp-period">Sep 2020 — Nov 2020</p>
+              <p class="xp-place">Blida, Algeria</p>
+              <span class="badge-soft">Internship</span>
+            </div>
+            <div class="xp-body">
+              <h3 class="xp-role">Software Development Engineer</h3>
+              <p class="xp-org">SARL BIOPURE</p>
+              <p class="xp-summary">Designed and developed a Flutter/Dart mobile application for managing and tracking
+                supplier orders — contributing to the digitalization of an operational process and its integration into
+                the information-system workflows of one of Africa's largest pharmaceutical companies.</p>
+              <ul class="tag-list tag-list--sm">
+                <li class="tag">Flutter</li>
+                <li class="tag">Dart</li>
+                <li class="tag">Mobile Development</li>
+                <li class="tag">Digitalization</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         RESEARCH — peer-reviewed publications
+         ========================================================= -->
+    <section class="section section--dark" id="research" aria-labelledby="research-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">03</span> Research</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="research-title">Research that <em>measures</em> its impact.</h2>
+            <div>
+              <p class="section-lede">Peer-reviewed papers at the intersection of reinforcement learning, multi-agent
+                systems, and environmental sensing.</p>
+              <ul class="head-pills">
+                <li>5 scientific &amp; technical outputs</li>
+                <li>7 presentations to international experts</li>
+              </ul>
+            </div>
+          </div>
+        </header>
+
+        <div class="pub-list">
+          <!-- PhD thesis — HAL / theses.fr metadata -->
+          <article class="pub reveal">
+            <div class="pub-side">
+              <span class="pub-type pub-type--thesis">PhD Thesis</span>
+              <span class="pub-year">2026</span>
+            </div>
+            <div class="pub-main">
+              <h3 class="pub-title">Reinforcement Learning for Mobility Optimization in Wireless Sensor Networks:
+                Application to Pollution Plume Monitoring Using UAV Fleets</h3>
+              <p class="pub-authors"><strong>M. S. Assenine</strong></p>
+              <p class="pub-venue"><em>INSA Lyon</em> · InfoMaths (ED 512) · Defended February 26, 2026 · NNT
+                2026ISAL0008</p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://inria.hal.science/tel-05919950" target="_blank"
+                  rel="noopener noreferrer">
+                  <span>HAL tel-05919950</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17 17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Journal article -->
+          <article class="pub reveal">
+            <div class="pub-side">
+              <span class="pub-type pub-type--journal">Journal Article</span>
+              <span class="pub-year">2023</span>
+            </div>
+            <div class="pub-main">
+              <h3 class="pub-title">Cooperative Deep Reinforcement Learning for Dynamic Pollution Plume Monitoring Using
+                a Drone Fleet</h3>
+              <p class="pub-authors"><strong>M. S. Assenine</strong>, W. Bechkit, I. Mokhtari, H. Rivano, K. Benatchba
+              </p>
+              <p class="pub-venue"><em>IEEE Internet of Things Journal</em> · October 2023</p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://doi.org/10.1109/JIOT.2023.3328242" target="_blank"
+                  rel="noopener noreferrer">
+                  <span>DOI 10.1109/JIOT.2023.3328242</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17 17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Conference article — AlgoTel (French-language paper, original title kept) -->
+          <article class="pub reveal">
+            <div class="pub-side">
+              <span class="pub-type pub-type--conf">Conference Paper</span>
+              <span class="pub-year">2025</span>
+            </div>
+            <div class="pub-main">
+              <h3 class="pub-title" lang="fr">Maximiser l’Informativité et la Connectivité pour une Planification
+                Optimale des Trajectoires Multi-Agents : Application à la Surveillance des Panaches de Pollution</h3>
+              <p class="pub-authors"><strong>M. S. Assenine</strong>, W. Bechkit, H. Rivano</p>
+              <p class="pub-venue"><em>AlgoTel 2025</em> — 27es Rencontres Francophones sur les Aspects Algorithmiques
+                des Télécommunications · June 2025 · Saint-Valery-sur-Somme, France</p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://hal.science/hal-04995802v1" target="_blank" rel="noopener noreferrer">
+                  <span>HAL hal-04995802</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17 17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Conference article — WoWMoM -->
+          <article class="pub reveal">
+            <div class="pub-side">
+              <span class="pub-type pub-type--conf">Conference Paper</span>
+              <span class="pub-year">2024</span>
+            </div>
+            <div class="pub-main">
+              <h3 class="pub-title">Informative and Communication-Efficient Multi-Agent Path Planning for Pollution
+                Plume Monitoring</h3>
+              <p class="pub-authors"><strong>M. S. Assenine</strong>, W. Bechkit, H. Rivano</p>
+              <p class="pub-venue"><em>IEEE WoWMoM 2024</em> — 25th IEEE International Symposium on a World of Wireless,
+                Mobile and Multimedia Networks · June 2024 · Perth, Australia</p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://doi.org/10.1109/WoWMoM60985.2024.00060" target="_blank"
+                  rel="noopener noreferrer">
+                  <span>DOI 10.1109/WoWMoM60985.2024.00060</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17 17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Preprint -->
+          <article class="pub reveal">
+            <div class="pub-side">
+              <span class="pub-type pub-type--preprint">Preprint</span>
+              <span class="pub-year">2024</span>
+            </div>
+            <div class="pub-main">
+              <h3 class="pub-title">Navigating the Smog: A Cooperative Multi-Agent RL for Accurate Air Pollution
+                Mapping through Data Assimilation</h3>
+              <p class="pub-authors">I. Mokhtari, W. Bechkit, <strong>M. S. Assenine</strong>, H. Rivano</p>
+              <p class="pub-venue"><em>arXiv preprint</em> · July 2024</p>
+              <div class="pub-links">
+                <a class="pub-link" href="https://doi.org/10.48550/arXiv.2407.12539" target="_blank"
+                  rel="noopener noreferrer">
+                  <span>DOI 10.48550/arXiv.2407.12539</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17 17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS — research software + selected GitHub projects
+         ========================================================= -->
+    <section class="section section--paper" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">04</span> Projects</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="projects-title">Built to answer <em>real</em> questions.</h2>
+            <p class="section-lede">Research frameworks, mobile apps, and systems projects — each one a problem I
+              wanted to understand by building it.</p>
+          </div>
+        </header>
+
+        <!-- Featured: research software from the PhD -->
+        <article class="featured-project reveal">
+          <div class="featured-copy">
+            <p class="featured-tag">Research · 2022–2026</p>
+            <h3 class="featured-title">4 modular R&amp;D frameworks for informative path planning</h3>
+            <p class="featured-desc">Designed for fleets of mobile sensors monitoring dynamic phenomena — such as
+              pollution plumes — under energy and communication-reliability constraints.</p>
+            <p class="featured-stack">Python · PyTorch · TensorFlow · TF-Agents · Ray RLlib · GPy · Adao · Gymnasium</p>
+          </div>
+          <ul class="featured-list">
+            <li><span class="featured-num">01</span><span>AI models</span></li>
+            <li><span class="featured-num">02</span><span>Simulators</span></li>
+            <li><span class="featured-num">03</span><span>Domain modules</span></li>
+            <li><span class="featured-num">04</span><span>Evaluation pipelines</span></li>
+          </ul>
+        </article>
+
+        <div class="projects-grid">
+          <!-- HIKARI -->
+          <article class="project reveal">
+            <div class="project-top">
+              <span class="project-period">Mar — Jun 2021</span>
+              <span class="project-kind">Systems</span>
+            </div>
+            <h3 class="project-title">Custom Linux Distribution — HIKARI</h3>
+            <p class="project-desc">Development, compilation, and interface design of a lightweight Debian-based Linux
+              distribution for educational use — system customization, package selection, and usability-oriented
+              interface design.</p>
+            <div class="project-foot">
+              <ul class="tag-list tag-list--sm">
+                <li class="tag">Linux</li>
+                <li class="tag">Debian</li>
+                <li class="tag">OS Customization</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Cisco VPN / MPLS -->
+          <article class="project reveal">
+            <div class="project-top">
+              <span class="project-period">Feb — Mar 2021</span>
+              <span class="project-kind">Networking</span>
+            </div>
+            <h3 class="project-title">VPN / MPLS Network Setup on Cisco (GNS3)</h3>
+            <p class="project-desc">Design, deployment, and secure configuration of VPN and MPLS-based network
+              architectures on Cisco equipment simulated in GNS3 — with a focus on routing, traffic isolation, and
+              network security.</p>
+            <div class="project-foot">
+              <ul class="tag-list tag-list--sm">
+                <li class="tag">Cisco</li>
+                <li class="tag">GNS3</li>
+                <li class="tag">MPLS</li>
+                <li class="tag">VPN</li>
+              </ul>
+              <a class="project-link" href="https://github.com/sami15as42/Cisco-VPN-MPLS-Advanced-Topologies"
+                target="_blank" rel="noopener noreferrer">
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- BIOPURE mobile app -->
+          <article class="project reveal">
+            <div class="project-top">
+              <span class="project-period">Sep — Nov 2020</span>
+              <span class="project-kind">Mobile</span>
+            </div>
+            <h3 class="project-title">Supplier Order Management App — BIOPURE</h3>
+            <p class="project-desc">Flutter and Dart mobile application for managing and tracking supplier orders,
+              built during an internship at SARL BIOPURE for one of Africa's largest pharmaceutical companies.</p>
+            <div class="project-foot">
+              <ul class="tag-list tag-list--sm">
+                <li class="tag">Flutter</li>
+                <li class="tag">Dart</li>
+                <li class="tag">Management Application</li>
+              </ul>
+              <a class="project-link" href="https://github.com/sami15as42/Biopure_app/tree/master" target="_blank"
+                rel="noopener noreferrer">
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- FAT32 -->
+          <article class="project reveal">
+            <div class="project-top">
+              <span class="project-period">Jun — Jul 2020</span>
+              <span class="project-kind">Systems</span>
+            </div>
+            <h3 class="project-title">FAT32 File System Manager</h3>
+            <p class="project-desc">Design and implementation of a FAT32 file system manager for Linux (Ubuntu) written
+              in C — covering low-level operations such as directory traversal, file manipulation, and disk structure
+              handling.</p>
+            <div class="project-foot">
+              <ul class="tag-list tag-list--sm">
+                <li class="tag">C</li>
+                <li class="tag">Linux</li>
+                <li class="tag">File Systems</li>
+              </ul>
+              <a class="project-link" href="https://github.com/sami15as42/FAT32_Manager" target="_blank"
+                rel="noopener noreferrer">
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- iSOLVIT -->
+          <article class="project reveal">
+            <div class="project-top">
+              <span class="project-period">Apr — Jul 2020</span>
+              <span class="project-kind">Mobile</span>
+            </div>
+            <h3 class="project-title">COVID-19 Tracking System — iSOLVIT / iCure</h3>
+            <p class="project-desc">Flutter and Dart mobile application that helps healthcare professionals track,
+              collect, and report COVID-19-related data.</p>
+            <div class="project-foot">
+              <ul class="tag-list tag-list--sm">
+                <li class="tag">Flutter</li>
+                <li class="tag">Dart</li>
+                <li class="tag">Healthcare</li>
+              </ul>
+              <a class="project-link" href="https://github.com/sami15as42/iSOLVIT" target="_blank"
+                rel="noopener noreferrer">
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- MMSim -->
+          <article class="project reveal">
+            <div class="project-top">
+              <span class="project-period">Feb — Jun 2019</span>
+              <span class="project-kind">Systems &amp; Web</span>
+            </div>
+            <h3 class="project-title">Memory Management Simulator (MMSim)</h3>
+            <p class="project-desc">Web-based simulator illustrating core memory management techniques in operating
+              systems — monoprogramming, multiprogramming with fixed and variable partitions, and virtual memory with
+              paging and address translation.</p>
+            <div class="project-foot">
+              <ul class="tag-list tag-list--sm">
+                <li class="tag">Operating Systems</li>
+                <li class="tag">Simulation</li>
+                <li class="tag">RAM/SSD/HDD</li>
+              </ul>
+              <a class="project-link" href="https://github.com/sami15as42/MMSim" target="_blank"
+                rel="noopener noreferrer">
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SKILLS — six capability cards, ways of working, languages
+         ========================================================= -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">05</span> Skills</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="skills-title">A stack that spans <em>theory</em> and deployment.</h2>
+            <p class="section-lede">From machine learning mathematics to Docker, CI/CD, and cloud infrastructure
+              — I work across the full lifecycle of an AI system.</p>
+          </div>
+        </header>
+
+        <div class="skills-grid">
+          <!-- AI & ML -->
+          <article class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="7" y="7" width="10" height="10" rx="2" />
+                  <path d="M9 3v2m6-2v2M9 19v2m6-2v2M3 9h2m-2 6h2m14-6h2m-2 6h2M10.5 10.5h3v3h-3z" />
+                </svg>
+              </span>
+              <h3>AI &amp; Machine Learning</h3>
+            </div>
+            <div class="skill-groups">
+              <div class="skill-group">
+                <h4>Classical ML</h4>
+                <ul class="chips">
+                  <li>Regression</li>
+                  <li>SVM</li>
+                  <li>Random Forest</li>
+                  <li>Naive Bayes</li>
+                  <li>Gaussian Processes</li>
+                </ul>
+              </div>
+              <div class="skill-group">
+                <h4>Deep Learning</h4>
+                <ul class="chips">
+                  <li>FC-NN</li>
+                  <li>MLP</li>
+                  <li>CNN</li>
+                  <li>RNN</li>
+                  <li>LSTM</li>
+                  <li>Transformers</li>
+                </ul>
+              </div>
+              <div class="skill-group">
+                <h4>Reinforcement Learning</h4>
+                <ul class="chips">
+                  <li>DQN</li>
+                  <li>DDQN</li>
+                  <li>Distributional RL</li>
+                  <li>Multi-Agent RL</li>
+                </ul>
+              </div>
+              <div class="skill-group">
+                <h4>Combinatorial Optimization</h4>
+                <ul class="chips">
+                  <li>Genetic Algorithms</li>
+                  <li>ACO</li>
+                  <li>Metaheuristics</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Generative & Agentic AI -->
+          <article class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M11 3.5 12.8 9l5.5 1.8-5.5 1.8L11 18l-1.8-5.4L3.7 10.8 9.2 9 11 3.5Z" />
+                  <path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z" />
+                </svg>
+              </span>
+              <h3>Generative &amp; Agentic AI</h3>
+            </div>
+            <ul class="chips chips--lg">
+              <li>LLMs</li>
+              <li>RAG (chunking, embeddings)</li>
+              <li>MCP</li>
+              <li>Prompt engineering</li>
+              <li>LangGraph</li>
+              <li>OpenHands</li>
+              <li>Claude Code</li>
+              <li>OpenAI Codex</li>
+              <li>OpenCode</li>
+              <li>Ollama</li>
+              <li>Harness Management</li>
+              <li>Skills</li>
+              <li>Discriminative models (Jev)</li>
+            </ul>
+          </article>
+
+          <!-- AI Frameworks -->
+          <article class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="m12 3 9 5-9 5-9-5 9-5Z" />
+                  <path d="m3 12 9 5 9-5M3 16l9 5 9-5" />
+                </svg>
+              </span>
+              <h3>AI Frameworks</h3>
+            </div>
+            <ul class="chips chips--lg">
+              <li>PyTorch</li>
+              <li>TensorFlow</li>
+              <li>Scikit-learn</li>
+              <li>Hugging Face</li>
+              <li>LangChain</li>
+              <li>Ray RLlib</li>
+              <li>TF-Agents</li>
+              <li>Gymnasium</li>
+              <li>GPy</li>
+              <li>ADAO</li>
+              <li>PANAME</li>
+            </ul>
+          </article>
+
+          <!-- Data Engineering -->
+          <article class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <ellipse cx="12" cy="6" rx="7" ry="3" />
+                  <path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6" />
+                </svg>
+              </span>
+              <h3>Data Engineering</h3>
+            </div>
+            <ul class="chips chips--lg">
+              <li>SQL (MySQL)</li>
+              <li>NoSQL (MongoDB)</li>
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Apache Airflow</li>
+              <li>R (analysis &amp; visualization)</li>
+            </ul>
+          </article>
+
+          <!-- MLOps & Cloud -->
+          <article class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M17.5 19H7a5 5 0 0 1-.9-9.92A6.5 6.5 0 0 1 18.7 10.6 4.25 4.25 0 0 1 17.5 19Z" />
+                </svg>
+              </span>
+              <h3>MLOps &amp; Cloud</h3>
+            </div>
+            <ul class="chips chips--lg">
+              <li>MLflow</li>
+              <li>DVC</li>
+              <li>Docker</li>
+              <li>Git / GitLab</li>
+              <li>CI/CD</li>
+              <li>AWS (SageMaker, S3, EC2)</li>
+            </ul>
+          </article>
+
+          <!-- Development & Computing -->
+          <article class="skill-card reveal">
+            <div class="skill-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" />
+                </svg>
+              </span>
+              <h3>Software Development &amp; Computing</h3>
+            </div>
+            <div class="skill-groups">
+              <div class="skill-group">
+                <h4>Languages</h4>
+                <ul class="chips">
+                  <li>Python</li>
+                  <li>C/C++</li>
+                  <li>Java</li>
+                  <li>Bash</li>
+                </ul>
+              </div>
+              <div class="skill-group">
+                <h4>Parallel &amp; HPC</h4>
+                <ul class="chips">
+                  <li>CUDA</li>
+                  <li>MPI</li>
+                  <li>Pthreads</li>
+                  <li>HPC</li>
+                </ul>
+              </div>
+              <div class="skill-group">
+                <h4>Virtualization</h4>
+                <ul class="chips">
+                  <li>KVM</li>
+                  <li>ESXi</li>
+                </ul>
+              </div>
+              <div class="skill-group">
+                <h4>Web &amp; Mobile</h4>
+                <ul class="chips">
+                  <li>JavaScript</li>
+                  <li>HTML/CSS</li>
+                  <li>PHP</li>
+                  <li>Flutter</li>
+                </ul>
+              </div>
+              <div class="skill-group">
+                <h4>Networking &amp; Embedded</h4>
+                <ul class="chips">
+                  <li>GNS3</li>
+                  <li>NS-3</li>
+                  <li>Arduino</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="skills-extra">
+          <!-- Transferable skills -->
+          <article class="work-card reveal">
+            <h3 class="mini-title">How I work</h3>
+            <ul class="chips">
+              <li>Project management &amp; coordination (Agile/Scrum, MS Project, POD teamwork)</li>
+              <li>Autonomy &amp; initiative</li>
+              <li>Planning &amp; organization</li>
+              <li>Critical thinking &amp; synthesis</li>
+              <li>Collaboration &amp; communication in multidisciplinary teams</li>
+              <li>Leadership &amp; supervision</li>
+              <li>Adaptability</li>
+              <li>Scientific &amp; technological watch</li>
+              <li>Research dissemination</li>
+            </ul>
+          </article>
+
+          <!-- Languages -->
+          <article class="lang-card reveal" aria-label="Languages">
+            <h3 class="mini-title">Languages</h3>
+            <ul class="lang-list">
+              <li><span class="lang-code">FR</span><span class="lang-name">French</span><span class="lang-level">C2</span></li>
+              <li><span class="lang-code">EN</span><span class="lang-name">English</span><span class="lang-level">C1</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EDUCATION — degrees, certifications, honors & awards
+         ========================================================= -->
+    <section class="section section--paper" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">06</span> Education &amp; credentials</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="education-title">Credentials that back the <em>work</em>.</h2>
+            <p class="section-lede">A PhD in computer science, an engineering degree with highest honors and a Master 2
+              in Academic Research, plus certifications that keep the foundations sharp.</p>
+          </div>
+        </header>
+
+        <div class="edu-grid">
+          <!-- Degrees -->
+          <ol class="edu-list">
+            <li class="edu-item reveal">
+              <p class="edu-period">2022 — 2026</p>
+              <div class="edu-body">
+                <h3>PhD in Computer Science &amp; AI</h3>
+                <p class="edu-org">INSA Lyon · Inria · CITI Lab <span>— Lyon, France</span></p>
+                <p class="edu-thesis"><span>Thesis</span> Reinforcement Learning for Mobility Optimization in Wireless
+                  Sensor Networks — Application to Pollution Plume Monitoring Using UAV Fleets.</p>
+                <p class="edu-desc">Designed innovative path planning methods for multi-agent systems based on deep
+                  reinforcement learning, to map dynamic phenomena under energy and connectivity constraints.</p>
+                <p class="edu-meta">Defended February 26, 2026 · Advisors: Prof. Walid Bechkit &amp; Prof. Hervé Rivano</p>
+              </div>
+            </li>
+
+            <li class="edu-item reveal">
+              <p class="edu-period">2017 — 2022</p>
+              <div class="edu-body">
+                <h3>Engineer's Degree in Computer Science <span lang="fr">(Ingénieur d'État en Informatique)</span></h3>
+                <p class="edu-org">ESI Algiers — École Nationale Supérieure d'Informatique <span>— Algiers, Algeria</span>
+                </p>
+                <p class="edu-desc">Specialization: Computer Systems. Graduated with Highest Honors
+                  (<span lang="fr">Très Bien</span>) — First of the class (<span lang="fr">Major de promotion</span>),
+                  GPA 4.0.</p>
+                <p class="edu-meta">Key coursework: AI (machine &amp; deep learning), algorithms, algebra, mathematical
+                  analysis, statistics, Markov chains, operations research, information systems, software engineering,
+                  databases, networks, project management.</p>
+                <p class="edu-desc">Also earned a <strong>Master 2 in Academic Research</strong> (2022) by adding
+                  coursework in scientific writing, data visualization, computer vision, reinforcement learning, and
+                  intellectual property.</p>
+              </div>
+            </li>
+
+            <li class="edu-item reveal">
+              <p class="edu-period">2017</p>
+              <div class="edu-body">
+                <h3>Baccalaureate in Mathematics</h3>
+                <p class="edu-org">Highest Honors (<span lang="fr">Mention Très Bien</span>)</p>
+              </div>
+            </li>
+          </ol>
+
+          <!-- Certifications -->
+          <aside class="cert-card reveal" aria-labelledby="cert-title">
+            <div class="cert-head">
+              <span class="skill-icon skill-icon--lime" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="8.5" />
+                  <path d="m8.5 12.2 2.4 2.4 4.6-5" />
+                </svg>
+              </span>
+              <h3 id="cert-title">Certifications</h3>
+            </div>
+            <ul class="cert-list">
+              <li>
+                <div>
+                  <p class="cert-name">EF SET English Certificate — C1 Advanced</p>
+                  <p class="cert-meta">EF SET · April 2022</p>
+                </div>
+                <a class="cert-link" href="https://cert.efset.org/EGc5ZK" target="_blank" rel="noopener noreferrer"
+                  aria-label="View EF SET certificate (opens in a new tab)">Certificate</a>
+              </li>
+              <li>
+                <div>
+                  <p class="cert-name">Fundamentals of Reinforcement Learning</p>
+                  <p class="cert-meta">University of Alberta · via Coursera · October 2021</p>
+                </div>
+                <a class="cert-link" href="https://coursera.org/share/997d22dc022e9c06ca90af9e386b9bd0" target="_blank"
+                  rel="noopener noreferrer" aria-label="View Coursera certificate (opens in a new tab)">Certificate</a>
+              </li>
+              <li>
+                <div>
+                  <p class="cert-name">CCNA 3 — Enterprise Networking, Security, and Automation</p>
+                  <p class="cert-meta">Cisco · October 2021</p>
+                </div>
+                <a class="cert-link"
+                  href="https://www.credly.com/badges/d42c3341-23ef-4189-b6ab-b1bdb639bd6d?source=linked_in_profile"
+                  target="_blank" rel="noopener noreferrer" aria-label="View CCNA 3 badge (opens in a new tab)">Badge</a>
+              </li>
+              <li>
+                <div>
+                  <p class="cert-name">CCNA 2 — Switching, Routing, and Wireless Essentials</p>
+                  <p class="cert-meta">Cisco · August 2021</p>
+                </div>
+                <a class="cert-link"
+                  href="https://www.credly.com/badges/97e1c77a-2f08-4dca-8297-a197b65254d7?source=linked_in_profile"
+                  target="_blank" rel="noopener noreferrer" aria-label="View CCNA 2 badge (opens in a new tab)">Badge</a>
+              </li>
+              <li>
+                <div>
+                  <p class="cert-name">CCNA 1 — Introduction to Networks</p>
+                  <p class="cert-meta">Cisco · April 2021</p>
+                </div>
+                <a class="cert-link"
+                  href="https://www.credly.com/badges/84dfa589-f42a-45d9-98e6-32938e5f82e0?source=linked_in_profile"
+                  target="_blank" rel="noopener noreferrer" aria-label="View CCNA 1 badge (opens in a new tab)">Badge</a>
+              </li>
+              <li>
+                <div>
+                  <p class="cert-name">Seeds for the Future</p>
+                  <p class="cert-meta">Huawei · September 2021</p>
+                  <p class="cert-note">Advanced training on AI and related topics — IoT, 5G, cloud computing — plus
+                    the Tech4Good hackathon.</p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <p class="cert-name">CNSS — Network Security Specialist</p>
+                  <p class="cert-meta">DefensityOne · International CyberSecurity Institute · July 2020</p>
+                  <p class="cert-note">Certificate ID: 20803179</p>
+                </div>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <!-- Honors & awards -->
+        <aside class="awards-card reveal" aria-labelledby="awards-title">
+          <div class="awards-head">
+            <span class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="9" r="5" />
+                <path d="m8.5 13.5-1.5 7 5-2.5 5 2.5-1.5-7" />
+              </svg>
+            </span>
+            <h3 id="awards-title">Honors &amp; Awards</h3>
+          </div>
+          <ul class="awards-list">
+            <li>
+              <p class="award-name">Highest Honors — First of the Class (GPA 4.0)</p>
+              <p class="award-meta">ESI Algiers · 2022</p>
+            </li>
+            <li>
+              <p class="award-name">Top ranks at ESI Algiers</p>
+              <p class="award-meta">4/252 (1st year) · 3/223 (2nd year) · 2/256 (3rd year) · 1st of class (4th year)</p>
+            </li>
+            <li>
+              <p class="award-name">FSPI LISEN 2020-02 Scholarship Laureate</p>
+              <p class="award-meta">Granted by the French Embassy in Algeria · 2021</p>
+            </li>
+            <li>
+              <p class="award-name">2nd Place — Tech4Good Hackathon</p>
+              <p class="award-meta">Huawei Seeds for the Future · 2021</p>
+            </li>
+            <li>
+              <p class="award-name">Top 9% — Google Kick Start</p>
+              <p class="award-meta">Round E · 2020</p>
+            </li>
+            <li>
+              <p class="award-name">Top 10% — Google Hash Code</p>
+              <p class="award-meta">2020</p>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TEACHING — courses at INSA Lyon, 2023–2026
+         ========================================================= -->
+    <section class="section" id="teaching" aria-labelledby="teaching-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">07</span> Teaching</p>
+          <div class="section-head-row">
+            <h2 class="section-title" id="teaching-title">Research moves faster when it's <em>shared</em>.</h2>
+            <p class="section-lede">150+ hours of teaching, mentoring, and training — including these courses at INSA
+              Lyon between 2023 and 2026.</p>
+          </div>
+        </header>
+
+        <div class="teaching-grid">
+          <!-- 2023–2024 -->
+          <article class="year-card reveal">
+            <h3 class="year-title"><span class="year-dot" aria-hidden="true"></span>2023 — 2024</h3>
+            <div class="course">
+              <div class="course-top">
+                <h4>Informatique et Société Numérique 1 <span lang="fr">(ISN1)</span></h4>
+                <span class="hours">32 h</span>
+              </div>
+              <p class="course-topic">IT and digital society</p>
+              <p class="course-meta"><span>Coordinator</span> Dr. Odyssée Merveille</p>
+              <p class="course-meta"><span>Level</span> 1st-year preparatory classes · FIMI department, INSA Lyon</p>
+            </div>
+            <div class="course">
+              <div class="course-top">
+                <h4>Informatique et Société Numérique 2 <span lang="fr">(ISN2)</span></h4>
+                <span class="hours">25 h</span>
+              </div>
+              <p class="course-topic">IT and digital society</p>
+              <p class="course-meta"><span>Coordinator</span> Prof. Mathieu Cunche</p>
+              <p class="course-meta"><span>Level</span> 1st-year preparatory classes · FIMI department, INSA Lyon</p>
+            </div>
+            <div class="course">
+              <div class="course-top">
+                <h4>Parcours Pluridisciplinaires d'Initiation à l'Ingénierie <span lang="fr">(P2i-2)</span></h4>
+                <span class="hours">16 h</span>
+              </div>
+              <p class="course-topic">Wireless Networks for Sensor Data Collection</p>
+              <p class="course-meta"><span>Coordinator</span> Prof. Walid Bechkit</p>
+              <p class="course-meta"><span>Level</span> 2nd-year preparatory classes · FIMI department, INSA Lyon</p>
+            </div>
+          </article>
+
+          <!-- 2024–2025 -->
+          <article class="year-card reveal">
+            <h3 class="year-title"><span class="year-dot" aria-hidden="true"></span>2024 — 2025</h3>
+            <div class="course">
+              <div class="course-top">
+                <h4>Performance des Réseaux <span lang="fr">(PRF)</span></h4>
+                <span class="hours">26 h</span>
+              </div>
+              <p class="course-topic">Network performance</p>
+              <p class="course-meta"><span>Coordinator</span> Prof. Walid Bechkit</p>
+              <p class="course-meta"><span>Level</span> 4th-year classes · TC department, INSA Lyon</p>
+            </div>
+            <div class="course">
+              <div class="course-top">
+                <h4>Parcours Pluridisciplinaires d'Initiation à l'Ingénierie <span lang="fr">(P2i-2)</span></h4>
+                <span class="hours">16 h</span>
+              </div>
+              <p class="course-topic">Wireless Networks for Sensor Data Collection</p>
+              <p class="course-meta"><span>Coordinator</span> Prof. Walid Bechkit</p>
+              <p class="course-meta"><span>Level</span> 2nd-year preparatory classes · FIMI department, INSA Lyon</p>
+            </div>
+          </article>
+
+          <!-- 2025–2026 -->
+          <article class="year-card reveal">
+            <h3 class="year-title"><span class="year-dot" aria-hidden="true"></span>2025 — 2026</h3>
+            <div class="course">
+              <div class="course-top">
+                <h4>Performance des Réseaux <span lang="fr">(PRF)</span></h4>
+                <span class="hours">26 h</span>
+              </div>
+              <p class="course-topic">Network performance</p>
+              <p class="course-meta"><span>Coordinator</span> Prof. Fabrice Valois</p>
+              <p class="course-meta"><span>Level</span> 4th-year classes · TC department, INSA Lyon</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT — emails, phone, address, links, references
+         ========================================================= -->
+    <section class="section section--dark contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-bg" aria-hidden="true">
+        <span class="glow glow-lime"></span>
+        <span class="glow glow-ember"></span>
+      </div>
+
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">08</span> Contact</p>
+          <div class="section-head-row">
+            <h2 class="section-title contact-title" id="contact-title">Let's talk about <em>trustworthy</em> AI.</h2>
+            <p class="section-lede">Hiring, research collaboration, or simply curious about AI? My inbox is open.</p>
+          </div>
+        </header>
+
+        <div class="contact-grid">
+          <!-- Primary emails -->
+          <div class="contact-primary reveal">
+            <p class="mono-label">Personal email</p>
+            <div class="email-row">
+              <a class="email-big" href="mailto:sami14as@gmail.com">sami14as@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="sami14as@gmail.com"
+                aria-label="Copy personal email address">
+                <svg class="copy-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="9" y="9" width="11" height="11" rx="2" />
+                  <path d="M5 15V6a2 2 0 0 1 2-2h9" />
+                </svg>
+                <svg class="check-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m5 12.5 4.5 4.5L19 7.5" />
+                </svg>
+                <span class="copy-text">Copy</span>
+              </button>
+            </div>
+
+            <div class="contact-pro">
+              <p class="mono-label">Professional email</p>
+              <div class="email-row email-row--sm">
+                <a href="mailto:mohamed-sami.assenine@inria.fr">mohamed-sami.assenine@inria.fr</a>
+                <button class="copy-btn copy-btn--sm" type="button" data-copy="mohamed-sami.assenine@inria.fr"
+                  aria-label="Copy professional email address">
+                  <svg class="copy-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="9" y="9" width="11" height="11" rx="2" />
+                    <path d="M5 15V6a2 2 0 0 1 2-2h9" />
+                  </svg>
+                  <svg class="check-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="m5 12.5 4.5 4.5L19 7.5" />
+                  </svg>
+                  <span class="copy-text">Copy</span>
+                </button>
+              </div>
+            </div>
+            <span class="visually-hidden" id="copy-status" role="status" aria-live="polite"></span>
+          </div>
+
+          <!-- Phone, address, base -->
+          <ul class="contact-details reveal">
+            <li>
+              <span class="detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6.6 3.5h2.6l1.5 4-2 1.4a12.5 12.5 0 0 0 6.4 6.4l1.4-2 4 1.5v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" />
+                </svg>
+              </span>
+              <div>
+                <p class="mono-label">Phone</p>
+                <a href="tel:+33745601066">+33&nbsp;7&nbsp;45&nbsp;60&nbsp;10&nbsp;66</a>
+              </div>
+            </li>
+            <li>
+              <span class="detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+              </span>
+              <div>
+                <p class="mono-label">Professional address</p>
+                <p>Building CEI-2, <span lang="fr">Centre Inria de Lyon</span><br>56 Boulevard Niels Bohr<br>CS 52132<br>69603 Villeurbanne, France</p>
+              </div>
+            </li>
+            <li>
+              <span class="detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+                </svg>
+              </span>
+              <div>
+                <p class="mono-label">Based in</p>
+                <p>Lyon, France</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Profile links -->
+        <ul class="contact-links reveal">
+          <li>
+            <a class="contact-link" href="https://www.linkedin.com/in/sami-assenine/" target="_blank"
+              rel="noopener noreferrer">
+              <span class="mono-label">LinkedIn</span>
+              <span class="contact-link-value">sami-assenine</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 17 17 7M9 7h8v8" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="contact-link" href="https://scholar.google.fr/citations?user=jdRO0dcAAAAJ" target="_blank"
+              rel="noopener noreferrer">
+              <span class="mono-label">Google Scholar</span>
+              <span class="contact-link-value">Publications &amp; citations</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 17 17 7M9 7h8v8" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="contact-link" href="https://github.com/sami15as42" target="_blank" rel="noopener noreferrer">
+              <span class="mono-label">GitHub</span>
+              <span class="contact-link-value">sami15as42</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 17 17 7M9 7h8v8" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a class="contact-link" href="Sami_Assenine_Futurum_Vitae_short_2027_en.pdf" download type="application/pdf">
+              <span class="mono-label">Curriculum Vitae</span>
+              <span class="contact-link-value">Download CV — English PDF</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4v11m0 0 4.2-4.2M12 15l-4.2-4.2M5 20h14" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Thesis references -->
+        <div class="references reveal">
+          <h3 class="mini-title mini-title--on-dark">Thesis references</h3>
+          <div class="ref-grid">
+            <article class="ref-card">
+              <p class="ref-name">Prof. Walid Bechkit</p>
+              <p class="ref-role">Professor, Université Lumière Lyon 2</p>
+              <p class="ref-note">PhD supervisor</p>
+              <a href="mailto:walid.bechkit@univ-lyon2.fr">walid.bechkit@univ-lyon2.fr</a>
+            </article>
+            <article class="ref-card">
+              <p class="ref-name">Prof. Hervé Rivano</p>
+              <p class="ref-role">Professor, IMT Atlantique Rennes</p>
+              <p class="ref-note">PhD co-supervisor</p>
+              <a href="mailto:herve.rivano@imt-atlantique.fr">herve.rivano@imt-atlantique.fr</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">SA</span>
+          <div>
+            <p class="footer-name">Sami Assenine</p>
+            <p class="footer-role">AI/ML Engineer · PhD in Computer Science</p>
+          </div>
+        </div>
+        <blockquote class="footer-quote">
+          <p>“What characterizes our era is the perfection of means and the confusion of ends.”</p>
+          <cite>— Albert Einstein</cite>
+        </blockquote>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> Sami Assenine. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating back-to-top control -->
+  <a class="back-to-top" href="#home" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 19V5m0 0-6 6m6-6 6 6" />
+    </svg>
+  </a>
+
+  <!-- Progressive enhancements: reveal on scroll, counters, nav, copy buttons -->
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
